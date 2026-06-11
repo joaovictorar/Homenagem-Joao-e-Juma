@@ -40,19 +40,19 @@ function tryPlayMusic() {
 function updateCounter() {
   const now = new Date();
   let years = now.getFullYear() - START_DATE.getFullYear();
-  let anniversaryThisYear = new Date(now.getFullYear(), START_DATE.getMonth(), START_DATE.getDate());
+
+  let anniversaryThisYear = new Date(
+    now.getFullYear(),
+    START_DATE.getMonth(),
+    START_DATE.getDate()
+  );
+
   if (now < anniversaryThisYear) years--;
-  const lastAnniversary = new Date(START_DATE.getFullYear() + years, START_DATE.getMonth(), START_DATE.getDate());
-  let months = (now.getFullYear() - lastAnniversary.getFullYear()) * 12 + now.getMonth() - lastAnniversary.getMonth();
-  let lastMonthDate = new Date(lastAnniversary);
-  lastMonthDate.setMonth(lastAnniversary.getMonth() + months);
-  if (now < lastMonthDate) { months--; lastMonthDate.setMonth(lastMonthDate.getMonth() - 1); }
-  const days = Math.floor((now - lastMonthDate) / (1000 * 60 * 60 * 24));
-  const hours = now.getHours();
-  document.getElementById('years').textContent = years;
-  document.getElementById('months').textContent = months;
-  document.getElementById('days').textContent = days;
-  document.getElementById('hours').textContent = hours;
+
+  document.getElementById('years').textContent = `${years} anos juntos ❤️`;
+  document.getElementById('months').textContent = `Mais de 5 anos vencendo a distância`;
+  document.getElementById('days').textContent = `11 anos escolhendo um ao outro`;
+  document.getElementById('hours').textContent = `O melhor ainda está por vir`;
 }
 updateCounter();
 setInterval(updateCounter, 60000);
