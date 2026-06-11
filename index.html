@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nossa História | João & Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hearts" id="hearts"></div>
+
+    <section class="lock-screen" id="lockScreen">
+      <div class="lock-card">
+        <p class="eyebrow">Uma surpresa feita só para você</p>
+        <h1>Olá, Vida ❤️</h1>
+        <p class="lock-text">
+          Para entrar nessa história, digite a senha que combina com você.
+        </p>
+        <input
+          id="passwordInput"
+          type="password"
+          placeholder="Digite a senha"
+          autocomplete="off"
+        />
+        <button id="enterBtn">Entrar</button>
+        <small id="errorMsg"></small>
+      </div>
+    </section>
+
+    <main id="site" class="hidden">
+      <audio id="bgMusic" loop>
+        <source src="assets/music/musica.mp3" type="audio/mpeg" />
+      </audio>
+
+      <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">15 de outubro • 11 anos de amor</p>
+          <h1>Nossa História</h1>
+          <p class="subtitle">
+            Antes de continuar, eu quero que você saiba uma coisa:<br /><strong
+              >você é a melhor parte da minha vida.</strong
+            >
+          </p>
+          <button id="playMusicBtn" class="music-btn">
+            🎵 Tocar nossa música
+          </button>
+        </div>
+      </header>
+
+      <section class="counter-section reveal">
+        <p class="eyebrow">Desde 15 de outubro</p>
+        <h2>O tempo passou, mas meu amor só cresceu.</h2>
+        <div class="counter" id="counter">
+          <div><strong id="years">11</strong><span>anos</span></div>
+          <div><strong id="months">0</strong><span>meses</span></div>
+          <div><strong id="days">0</strong><span>dias</span></div>
+          <div><strong id="hours">0</strong><span>horas</span></div>
+        </div>
+      </section>
+
+      <section class="chapter reveal">
+        <div class="chapter-text">
+          <span>Capítulo 1</span>
+          <h2>O amor que cresceu</h2>
+          <p>
+            Quando tudo começou, eu jamais imaginaria quantas histórias
+            viveríamos juntos. O tempo passou, nós mudamos, crescemos e
+            amadurecemos. Mas uma coisa nunca mudou: o quanto eu amo você.
+          </p>
+        </div>
+        <div class="photo-stack">
+          <img src="assets/fotos/inicio_01.jpg" alt="Nossa história" />
+          <img src="assets/fotos/inicio_02.jpg" alt="Nossa história" />
+        </div>
+      </section>
+
+      <section class="chapter reverse reveal">
+        <div class="chapter-text">
+          <span>Capítulo 2</span>
+          <h2>Nem a distância nos separou</h2>
+          <p>
+            Por mais de 5 anos a vida nos colocou em cidades diferentes. Tivemos
+            saudade. Tivemos despedidas. Tivemos quilômetros entre nós. Mas
+            nunca deixamos de escolher um ao outro.
+          </p>
+          <p class="highlight-line">
+            A distância nos testou. Mas nunca nos venceu.
+          </p>
+        </div>
+        <div class="photo-stack">
+          <img src="assets/fotos/distancia_01.jpg" alt="Mesmo longe" />
+          <img src="assets/fotos/distancia_02.jpg" alt="Mesmo longe" />
+        </div>
+      </section>
+
+      <section class="chapter reveal">
+        <div class="chapter-text">
+          <span>Capítulo 3</span>
+          <h2>Nossa melhor versão</h2>
+          <p>
+            Treinamos juntos. Crescemos juntos. Evoluímos juntos. E eu amo saber
+            que ainda estamos construindo nossa melhor versão lado a lado.
+          </p>
+          <p>
+            Nos dias bons e nos dias difíceis, seguimos aprendendo a ser mais
+            fortes. Não só no corpo, mas principalmente como casal.
+          </p>
+        </div>
+        <div class="photo-stack">
+          <img src="assets/fotos/treino_01.jpg" alt="Treinos juntos" />
+          <img src="assets/fotos/treino_02.jpg" alt="Treinos juntos" />
+        </div>
+      </section>
+
+      <section class="chapter reverse reveal">
+        <div class="chapter-text">
+          <span>Capítulo 4</span>
+          <h2>Meu orgulho</h2>
+          <p>
+            Uma das coisas que mais admiro em você é a forma como luta pelos
+            seus sonhos.
+          </p>
+          <p>
+            Ver sua dedicação, e tudo que você vem
+            construindo me inspira todos os dias.
+          </p>
+          <p class="highlight-line">
+            Eu tenho muito orgulho da mulher que você é.
+          </p>
+        </div>
+        <div class="photo-stack single">
+          <img src="assets/fotos/orgulho_01.jpg" alt="Meu orgulho" />
+        </div>
+      </section>
+
+      <section class="admiration-section reveal">
+        <p class="eyebrow">O que mais admiro em você</p>
+        <h2>Você é amada em cada detalhe.</h2>
+        <div class="admiration-grid">
+          <div>
+            <strong>❤️ Sua força</strong
+            ><span>Mesmo quando é difícil, você continua.</span>
+          </div>
+          <div>
+            <strong>✨ Sua determinação</strong
+            ><span>Você corre atrás dos seus sonhos com coragem.</span>
+          </div>
+          <div>
+            <strong>🤍 Seu coração</strong
+            ><span>Seu jeito de cuidar de quem ama é lindo.</span>
+          </div>
+          <div>
+            <strong>🌹 Sua inteligência</strong
+            ><span>Você me inspira mais do que imagina.</span>
+          </div>
+          <div>
+            <strong>🙏 Sua fé</strong
+            ><span>Nos momentos difíceis, você permanece forte.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="phrase-section reveal">
+        <p class="eyebrow">11 anos em uma frase</p>
+        <h2>Depois de 11 anos...</h2>
+        <p>Eu ainda me sinto sortudo por ter você na minha vida.</p>
+      </section>
+
+      <section class="gallery-section reveal">
+        <p class="eyebrow">Momentos que guardo no coração</p>
+        <h2>
+          Os melhores lugares sempre foram aqueles onde eu estava com você.
+        </h2>
+        <div class="gallery">
+          <img src="assets/fotos/momentos_01.jpg" alt="Momentos" />
+          <img src="assets/fotos/momentos_02.jpg" alt="Momentos" />
+          <img src="assets/fotos/momentos_03.jpg" alt="Momentos" />
+          <img src="assets/fotos/momentos_04.jpg" alt="Momentos" />
+          <img src="assets/fotos/aniversario_01.jpg" alt="Momentos" />
+          <img src="assets/fotos/casa_01.jpg" alt="Momentos" />
+          <img src="assets/fotos/praia_01.jpg" alt="Momentos" />
+          <img src="assets/fotos/beijo_02.jpg" alt="Momentos" />
+        </div>
+      </section>
+
+      <section class="letter-section reveal">
+        <div class="letter-card">
+          <p class="eyebrow">Minha carta para você</p>
+          <h2>Vida,</h2>
+          <p id="typedLetter"></p>
+        </div>
+      </section>
+
+      <section class="final-section">
+        <div class="final-overlay"></div>
+        <div class="final-content reveal">
+          <p>
+            Depois de 11 anos, existe uma coisa que continua igual ao primeiro
+            dia.
+          </p>
+          <h2>O jeito que meu coração acelera quando penso em você.</h2>
+
+          <p>Obrigado por dividir sua vida comigo.</p>
+          <p>Obrigado por permanecer.</p>
+          <p>Obrigado por acreditar em nós.</p>
+
+          <h1>Vida ❤️</h1>
+
+          <p>A distância passou.</p>
+          <p>O tempo passou.</p>
+          <p>As dificuldades passaram.</p>
+          <h2>Mas o nosso amor permaneceu.</h2>
+
+          <h3>O melhor da nossa história ainda está por vir. ❤️</h3>
+          <h1>Eu te amo.</h1>
+          <strong>João Victor ❤️</strong>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
