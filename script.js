@@ -49,10 +49,10 @@ function updateCounter() {
 
   if (now < anniversaryThisYear) years--;
 
-  document.getElementById('years').textContent = `${years} anos juntos ❤️`;
-  document.getElementById('months').textContent = `Mais de 5 anos vencendo a distância`;
-  document.getElementById('days').textContent = `11 anos escolhendo um ao outro`;
-  document.getElementById('hours').textContent = `O melhor ainda está por vir`;
+  document.getElementById('years').textContent = years;
+  document.getElementById('months').textContent = '+5';
+  document.getElementById('days').textContent = years;
+  document.getElementById('hours').textContent = '∞';
 }
 updateCounter();
 setInterval(updateCounter, 60000);
